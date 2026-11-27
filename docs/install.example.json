@@ -1,0 +1,14 @@
+{
+  "repo_url": "https://github.com/OWNER/agentdashboard-mcp",
+  "name": "agentdashboard",
+  "subdir": ".",
+  "template": "python-uv",
+  "run_cmd": ["agentdashboard-mcp"],
+  "transport": "http",
+  "env_keys": [
+    {"name": "AD_BASE_URL", "description": "Adres Dashboardu osiągalny z kontenera", "required": true},
+    {"name": "AD_API_KEY", "description": "Osobny klucz AD_MCP_API_KEY z Dashboardu", "required": true},
+    {"name": "AD_TOOLSET", "description": "read, operator lub admin", "required": true},
+    {"name": "MCP_ALLOWED_HOSTS", "description": "mcp-agentdashboard:8000,mcp-agentdashboard,localhost:8000,127.0.0.1:8000", "required": true}
+  ]
+}
